@@ -7,3 +7,11 @@ Miembros:
 - Mirenda, Lautaro
 - Bacigalup, Agustín
 - Acosta, Javier
+
+***
+
+_Roles y responsabilidades de cada uno de los miembros del equipo - 08/04/2015_
+
+Scrum master: Agustín Bacigalup
+
+Desarrolladores: Lautaro Mirenda, Javier Acosta
