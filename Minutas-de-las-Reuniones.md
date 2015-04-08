@@ -1,4 +1,8 @@
-### 
+### 26/03/2015
+Segunda entrevista con los dueños de Bestnid, en cual se realizan las preguntas previamente formuladas. 
+
+### 25/03/2015
+Reunión presencial para comenzar a desarrollar el documento SRS (Std. 830), y ajustes en la documentación de la primer entrevista.
 
 ### 22/03/2015
 Reunión presencial para acomodar ideas de la primer entrevista. Se paso en limpio la misma y se formuló nuevas preguntas para la próxima reunión con los dueños.
