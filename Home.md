@@ -1,1 +1,9 @@
-Welcome to the bestnid wiki!
+# Grupo 46 - Ingeniería de Software 2 2014 - UNLP
+
+Una subasta o remate es una venta organizada de un producto basado en la competencia directa, es decir, aquel comprador (postor) que pague la mayor cantidad de dinero o de bienes es quien se quedará con el producto en cuestión. En Bestnid el bien subastado no se adjudica al postor que más dinero haya ofrecido por él, sino que cada postor comunica por qué necesita dicho producto, y el subastador elegirá un ganador. 
+
+Miembros:
+
+- Mirenda, Lautaro
+- Bacigalup, Agustín
+- Acosta, Javier
