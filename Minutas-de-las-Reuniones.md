@@ -2,7 +2,7 @@
 Reunión virtual mediante llamada de voz para avanzar con el documento SRS, y subir documentación a github.com
 
 ### 01/04/2015
-Reunión virtual mediante llamada de voz para avanzar con el documento SRS.
+Reunión virtual extendida mediante llamada de voz para avanzar con el documento SRS.
 
 ### 26/03/2015
 Segunda entrevista con los dueños de Bestnid, en cual se realizan las preguntas previamente formuladas. 
