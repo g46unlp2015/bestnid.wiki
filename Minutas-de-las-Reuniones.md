@@ -1,3 +1,6 @@
+### 09/04/2015
+Reunión presencial para registrar historias de usuario, y pensar en el modelo relación-entidad.
+
 ### 08/04/2015
 Reunión virtual mediante llamada de voz para avanzar con el documento SRS, y subir documentación a github.com
 
