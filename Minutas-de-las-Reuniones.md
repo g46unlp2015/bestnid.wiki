@@ -1,3 +1,6 @@
+### 16/04/2015
+Reunión presencial para aprender sobre el uso de la plataforma Pivotal Tracker, y corrección de historias de usuario.
+
 ### 09/04/2015
 Reunión presencial para registrar historias de usuario, y pensar en el modelo relación-entidad.
 
