@@ -1,3 +1,9 @@
+### 23/04/2015
+Reunión virtual mediante llamada de voz para agregar y corregir Historias de Usuario a Pivotal Tracker. Se hizo una correción al documento SRS.
+
+### 22/04/2015
+Reunión virtual mediante llamada de voz para ordenar y agregar Historias de Usuario a la plataforma Pivotal Tracker. Se corrigió el modelo relación-entidad.
+
 ### 16/04/2015
 Reunión presencial para aprender sobre el uso de la plataforma Pivotal Tracker, y corrección de historias de usuario.
 
