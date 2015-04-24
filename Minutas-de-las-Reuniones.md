@@ -1,4 +1,7 @@
 ### 23/04/2015
+Reunión prensencial para comprender las pautas necesarias sobre el documento PGP.
+
+### 23/04/2015
 Reunión virtual mediante llamada de voz para agregar y corregir Historias de Usuario a Pivotal Tracker. Se hizo una correción al documento SRS.
 
 ### 22/04/2015
