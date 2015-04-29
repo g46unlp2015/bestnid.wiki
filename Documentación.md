@@ -13,3 +13,7 @@ https://docs.google.com/document/d/1ezH2aF_8PPO-HtYFyY-sPDTh1c-3OxJUlf7GECwxm8w/
 ### SRS (Std. 830)
 
 https://docs.google.com/document/d/1jRLDpHPw2rXgg7z6qgb08HA4bfkI_3LWVSgPEj2P_Ow/edit?usp=sharing
+
+### Modelo entidad-relación
+
+https://drive.google.com/file/d/0B_yllQrOLIKWZGNZSjBoWTVqdnc/view?usp=sharing
