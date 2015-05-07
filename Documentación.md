@@ -18,6 +18,6 @@ https://docs.google.com/document/d/1jRLDpHPw2rXgg7z6qgb08HA4bfkI_3LWVSgPEj2P_Ow/
 
 https://drive.google.com/file/d/0B_yllQrOLIKWZGNZSjBoWTVqdnc/view?usp=sharing
 
-### PGP
+### PGP (Std. 1058)
 
 https://docs.google.com/document/d/1AMKPfJw8vAFRD1lyHf7LdMpvluwwxwKltWG_kP39HMk/edit?usp=sharing
