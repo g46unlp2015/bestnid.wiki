@@ -1,4 +1,7 @@
 ### 07/05/2015
+Reunión presencial para analizar y discutir sobre el informe específico de Riesgos a confeccionar.
+
+### 07/05/2015
 Reunión virtual mediante llamada de voz para corregir ultimos detalles antes de la entrega del documento PGP, y correción de la entrega 2 en Pivotal Tracker.
 
 ### 04/05/2015
