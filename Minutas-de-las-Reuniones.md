@@ -1,3 +1,12 @@
+### 21/05/2015
+Correción de la primera entrega del documento PGP.
+
+### 20/05/2015
+Reunión virtual mediante llamada de voz para la realización del informe de Diseño de Interfaces.
+
+### 14/05/2015
+Reunión presencial para analizar y discutir sobre el informe específico de Diseño de Interfaces.
+
 ### 07/05/2015
 Reunión presencial para analizar y discutir sobre el informe específico de Riesgos a confeccionar.
 
