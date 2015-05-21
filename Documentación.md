@@ -21,3 +21,9 @@ https://drive.google.com/file/d/0B_yllQrOLIKWZGNZSjBoWTVqdnc/view?usp=sharing
 ### PGP (Std. 1058)
 
 https://docs.google.com/document/d/1AMKPfJw8vAFRD1lyHf7LdMpvluwwxwKltWG_kP39HMk/edit?usp=sharing
+
+### PGP - Informe de Riesgos
+https://docs.google.com/document/d/1Z4LHQLWBfBIhqvaMU1MkNbo23pZTyhOvgOx-_OYOXLQ/edit?usp=sharing
+
+### PGP - Diseño de Interfaces
+https://docs.google.com/document/d/1Su8SzBzhOdveDkuHRSCuPdr6v23mNOaYX-fpdSU8qZ0/edit?usp=sharing
