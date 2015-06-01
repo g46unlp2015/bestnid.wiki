@@ -1,3 +1,18 @@
+### 31/05/2015
+Reunión presencial. Se implementa formulario de registración, y se finaliza ordenamiento de listado.
+
+### 29/05/2015
+Reunión presencial para continuar implementación del primer Sprint. Se agrega sesión de usuarios y listado de subastas. También se agrega un buscador.
+
+### 28/05/2015
+Reunión presencial para mostrar un primer esquema del sistema.
+
+### 27/05/2015
+Reunión presencial para realizar un esquema de la interfaz web, y esquema de la base de datos.
+
+### 22/05/2015
+Reunión presencial para hacer planificacion de las historias de usuario, y comenzar la realizacion de las historias elegidas.
+
 ### 21/05/2015
 Correción de la primera entrega del documento PGP.
 
