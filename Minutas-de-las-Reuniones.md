@@ -1,3 +1,9 @@
+### 25/06/2015
+Reunión presencial. Se muestra lo implementado hasta ahora. Se corrigen errores con respecto a las historias de usuario correspondientes al segundo sprint.
+
+### 23/06/2015
+Reunión presencial. Se implementa creación de subastas, modificación de subastas, eliminación de subastas y alta  de ofertas.
+
 ### 31/05/2015
 Reunión presencial. Se implementa formulario de registración, y se finaliza ordenamiento de listado.
 
