@@ -25,3 +25,11 @@ _Roles y responsabilidades de cada uno de los miembros del equipo - 07/05/2015_
 Scrum master: Lautaro Mirenda
 
 Desarrolladores: Agustín Bacigalup, Javier Acosta
+
+***
+
+_Roles y responsabilidades de cada uno de los miembros del equipo - 08/07/2015_
+
+Scrum master: Javier Acosta
+
+Desarrolladores: Agustín Bacigalup, Lautaro Mirenda
