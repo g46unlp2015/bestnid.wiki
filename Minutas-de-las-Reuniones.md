@@ -1,5 +1,5 @@
 ### 16/07/2015
-Reunión presencial. Se muestra lo implementado hasta ahora. Se corrigen errores con respecto a las historias de usuario correspondientes al tercer sprint. 
+Reunión presencial. Se continua con la implementacion. Se muestra lo implementado hasta ahora. Se corrigen errores con respecto a las historias de usuario correspondientes al tercer sprint. 
 
 ### 07/07/2015
 Reunión presencial. Se termina de agregar los puntaje a las historias de usuarios. Se implementan las historias modificar el monto de una oferta, seleccionar oferta ganadora, reporte de ventas, eliminar mi cuenta, reporte de usuario, modificar información de cuenta, eliminar usuario del sistema.  
